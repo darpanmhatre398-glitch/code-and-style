@@ -15,12 +15,11 @@ html, body{
 }
 .navbar {
     padding-top: 60px;
-    background-color: aquamarine;
     display : flex;
     justify-content: space-between;
 }
 .sub-heading{
-    background-color: aqua;
+  
     line-height: 90px;
     letter-spacing: -7.9px;
 }
@@ -49,21 +48,23 @@ html, body{
 
 .head3{
     text-wrap: wrap;
-    background-color: rgb(18, 255, 176);
+
     font-size: 15px;
     padding-top: 10px;
 }
 
 .picture{
     padding-top: 15px;
-    background-color: blueviolet;
+   
     height: 14rem;
 display: flex;
 /* justify-content: space-between; */
 }
 
 .card-1{
-    background-color: blanchedalmond;
+   
+    display: flex;
+    align-items: flex-end;
 }
 
 .img-cards{
@@ -71,13 +72,26 @@ display: flex;
     height: 100%;
     padding-left: calc(43rem - 4px);
     gap: 12px;
+    
 } 
 
 .img-card{
-    width: 8rem;
+    width: 12rem;
     
 }
 
 .img-card img{
     width: 100%;
+    border-radius: 5px;
+    height: calc(14rem - 25px);
+    
+}
+.bottom-head{
+    font-size: 6em;
+
+    text-align: center;
+}
+footer{
+    text-align: center;
+    padding-left: 15rem;
 }
